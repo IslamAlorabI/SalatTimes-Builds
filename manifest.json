@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "play": {
+    "versionCode": 21,
+    "versionName": "1.7.0-stable",
+    "minSupportedVersionCode": 1,
+    "releasedAt": "2026-11-04",
+    "storeUrl": "https://play.google.com/store/apps/details?id=islamalorabi.salat.times",
+    "changelog": {
+      "en": [
+        "Added Google Drive backup and restore",
+        "Added a warning when your phone time is incorrect to help avoid wrong prayer times",
+        "Improved language support and right-to-left behavior across the app",
+        "Localized more screen content",
+        "Added status bar icon styles for live notifications",
+        "Added Dhikr sharing as an image with customizable styles"
+      ]
+    }
+  },
+  "apk": {
+    "versionCode": 21,
+    "versionName": "1.7.0-stable",
+    "minSupportedVersionCode": 1,
+    "releasedAt": "2026-11-04",
+    "downloadUrl": "https://github.com/IslamAlorabI/SalatTimes-Builds/releases/download/ST-261104-v1.7.0-stable-317dffb/ST-261104-v1.7.0-stable-317dffb.apk",
+    "releasePageUrl": "https://github.com/IslamAlorabI/SalatTimes-Builds/releases/tag/ST-261104-v1.7.0-stable-317dffb",
+    "sha256": "",
+    "sizeBytes": 91134287,
+    "changelog": {
+      "en": [
+        "Added Google Drive backup and restore",
+        "Added a warning when your phone time is incorrect to help avoid wrong prayer times",
+        "Improved language support and right-to-left behavior across the app",
+        "Localized more screen content",
+        "Added status bar icon styles for live notifications",
+        "Added Dhikr sharing as an image with customizable styles"
+      ]
+    }
+  }
+}
